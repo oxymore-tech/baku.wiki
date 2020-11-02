@@ -1,4 +1,6 @@
-# In this article, we will go over a few concepts that you need to now to help on the baku project
+# Core Principles
+
+In this article, we will go over a few concepts that you need to now to help on the baku project
 
 ## Movie Structure
 
