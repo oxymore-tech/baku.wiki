@@ -1,7 +1,5 @@
 # Frontend Core Principles
 
-In this article, we will go over a few concepts that you need to now to help on the baku project
-
 ## Movie Structure
 
 * In Baku, users create movies by creating shots and capturing images. They can also move those images around, copy them, remove them. All those actions are saved as "Events". A movie can be visualized as a plain JSON Object, an array of said events.
