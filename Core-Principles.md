@@ -1,4 +1,4 @@
-# Core Principles
+# Frontend Core Principles
 
 In this article, we will go over a few concepts that you need to now to help on the baku project
 
@@ -27,3 +27,7 @@ The store is divided in 6 parts :
 * User - Handles everything related to the current user (nickname, history of seen project...)
 * Clipboard - Handles copy actions (quite a simple state, could be moved to project store)
 * Socket - Handle everything related to the websocket connectivity to the server (responsible for real time updates of movies)
+
+***
+
+# Backend Core Principles
