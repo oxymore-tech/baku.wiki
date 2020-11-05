@@ -29,3 +29,19 @@ The store is divided in 6 parts :
 ***
 
 # Backend Core Principles
+
+## Code Structure
+
+The back-end code is divided into a few packages:
+* api - Defines the high level services (interfaces) & methods used by baku
+* model - Contains all the object used by the backend
+* rest - Contains all the Rest APIs end points regrouped into Controllers
+* service - Defines the implementation of services from api package
+
+## Services
+* HistoryService - Contains the logic for the event based system  
+* ImageService - Handles everything around images (upload, export...)
+* MovieService - Handles movie generation (.mp4 creation & download)
+* PermissionService - Contains the logic about permissions
+* CollaborationSyncService - Handles the realtime communication between users
+* IssueService - Manages the issues raises by users in the UI & bridges them to github
