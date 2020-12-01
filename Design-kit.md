@@ -1,0 +1,55 @@
+# Design kit
+
+
+
+## Typography
+
+H1/Montserrat/ExtraLight/80px
+H2/Montserrat/Light/76px
+H3/Montserrat/Medium/47px
+H4/Montserrat/Bold/30px
+H5/Montserrat/Light/24px
+H6/Montserrat/Regular/20px
+
+Subtitle 1/Montserrat/Regular/18px
+Subtitle 2/Montserrat/Regular/16px
+
+Body 1/Montserrat/Regular/16px
+Body 2/Montserrat/light/14px
+
+BUTTON/Roboto/Light/16px
+
+Caption/Roboto/Regular/12px
+
+
+## Montserrat
+
+Designed by Julieta Ulanovsky, Sol Matas, Juan Pablo del Peral, Jacques Le Bailly
+https://fonts.google.com/specimen/Montserrat
+
+## Color Scheme
+
+Primary
+#fe676f
+
+Secondary
+#ffbd72
+
+Surface
+#FFFFFF
+
+Background
+#f2f2f2
+
+Background
+#455054
+
+Background
+#616161
+
+Background
+#7f7f7f
+
+#a1a7a9
+Background
+
