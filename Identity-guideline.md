@@ -44,15 +44,13 @@ H2/Montserrat/Light/76px
 
 H3/Montserrat/Medium/47px
 
-H4/Montserrat/Bold/30px
+H4/Montserrat/Light/24px
 
-H5/Montserrat/Light/24px
+H5/Montserrat/Regular/20px
 
-H6/Montserrat/Regular/20px
+H6/Montserrat/Regular/18px
 
-Subtitle 1/Montserrat/Regular/18px
-
-Subtitle 2/Montserrat/Regular/16px
+Subtitle 1/Montserrat/Regular/16px
 
 Body 1/Montserrat/Light/16px
 
