@@ -34,7 +34,7 @@ Background
 Background
 #a1a7a9
 
-<img src="http://bakuanimation.com/media/img/color.png" alt="Baku_logo" width="1917" >
+<img src="http://bakuanimation.com/media/img/color.png" alt="Baku_logo"  >
 
 ## Typography
 
@@ -62,7 +62,7 @@ BUTTON/Roboto/Light/16px
 
 Caption/Roboto/Regular/16px
 
-<img src="http://bakuanimation.com/media/img/typography.png" alt="Baku_logo" width="1917" >
+<img src="http://bakuanimation.com/media/img/typography.png" alt="Baku_logo" >
 
 ***
 
