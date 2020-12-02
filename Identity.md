@@ -1,5 +1,39 @@
 # Design kit
 
+## Logo
+
+![](http://bakuanimation.com/media/img/baku_anim_logo.png)
+
+![](http://bakuanimation.com/media/img/baku_anim_logo_makingof.png)
+
+***
+
+## Color Scheme
+
+Primary
+#fe676f
+
+Secondary
+#ffbd72
+
+Surface
+#FFFFFF
+
+Background
+#f2f2f2
+
+Background
+#455054
+
+Background
+#616161
+
+Background
+#7f7f7f
+
+Background
+#a1a7a9
+
 ## Typography
 
 H1/Montserrat/ExtraLight/80px
@@ -33,33 +67,3 @@ Caption/Roboto/Regular/12px
 Designed by Julieta Ulanovsky, Sol Matas, Juan Pablo del Peral, Jacques Le Bailly
 
 https://fonts.google.com/specimen/Montserrat
-
-***
-
-## Color Scheme
-
-Primary
-#fe676f
-
-Secondary
-#ffbd72
-
-Surface
-#FFFFFF
-
-Background
-#f2f2f2
-
-Background
-#455054
-
-Background
-#616161
-
-Background
-#7f7f7f
-
-Background
-#a1a7a9
-
-
