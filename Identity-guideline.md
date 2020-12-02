@@ -1,6 +1,6 @@
 # Design kit
 
-## Logo
+## Logotype
 
 <img src="http://bakuanimation.com/media/img/baku_anim_logo.png" alt="Baku_logo" width="400" >
 
@@ -34,6 +34,8 @@ Background
 Background
 #a1a7a9
 
+<img src="http://bakuanimation.com/media/img/color.png" alt="Baku_logo" width="1917" >
+
 ## Typography
 
 H1/Montserrat/ExtraLight/80px
@@ -52,13 +54,15 @@ Subtitle 1/Montserrat/Regular/18px
 
 Subtitle 2/Montserrat/Regular/16px
 
-Body 1/Montserrat/Regular/16px
+Body 1/Montserrat/Light/16px
 
-Body 2/Montserrat/light/14px
+Body 2/Montserrat/Light/14px
 
 BUTTON/Roboto/Light/16px
 
-Caption/Roboto/Regular/12px
+Caption/Roboto/Regular/16px
+
+<img src="http://bakuanimation.com/media/img/typography.png" alt="Baku_logo" width="1917" >
 
 ***
 
