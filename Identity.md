@@ -2,9 +2,9 @@
 
 ## Logo
 
-![](http://bakuanimation.com/media/img/baku_anim_logo.png width="400")
+<img src="http://bakuanimation.com/media/img/baku_anim_logo.png" alt="Baku_logo" width="400" >
 
-![](http://bakuanimation.com/media/img/baku_anim_logo_makingof.png width="400")
+<img src="http://bakuanimation.com/media/img/baku_anim_logo_makingof.png" alt="Baku_logo_makingof" width="400" >
 
 ***
 
