@@ -93,6 +93,7 @@ Grid :
 <img src="http://bakuanimation.com/media/img/grid.png" alt="grid" width="360" >
 
 Keyline :
+
 <img src="http://bakuanimation.com/media/img/Keyline.png" alt="Keyline" width="360" >
 
 Square :
