@@ -36,6 +36,10 @@ Background
 
 <img src="http://bakuanimation.com/media/img/color.png" alt="Baku_logo"  >
 
+
+***
+
+
 ## Typography
 
 H1/Montserrat/ExtraLight/80px
@@ -62,13 +66,14 @@ Caption/Roboto/Regular/16px
 
 <img src="http://bakuanimation.com/media/img/typography.png" alt="Baku_logo" >
 
-***
-
 ## Montserrat
 
 Designed by Julieta Ulanovsky, Sol Matas, Juan Pablo del Peral, Jacques Le Bailly
 
 https://fonts.google.com/specimen/Montserrat
+
+
+***
 
 
 ## icons
@@ -83,15 +88,26 @@ System icons are displayed as 18 x 18 dp. Create icons for viewing at 100% scale
 
 Specific keylines are present for certain shapes: circle, square, rectangle, orthogonals, and diagonals. These basic shapes help unify Google system icons and regulate their placement on the icon grid.
 
-<img src="http://bakuanimation.com/media/img/grid.png" alt="grid" >
+Grid :
 
-<img src="http://bakuanimation.com/media/img/Keyline.png" alt="Keyline" >
+<img src="http://bakuanimation.com/media/img/grid.png" alt="grid" width="360" >
 
-<img src="http://bakuanimation.com/media/img/Square.png" alt="Square" >
+Keyline :
+<img src="http://bakuanimation.com/media/img/Keyline.png" alt="Keyline" width="360" >
 
-<img src="http://bakuanimation.com/media/img/Circle.png" alt="Circle" >
+Square :
 
-<img src="http://bakuanimation.com/media/img/Vertical Rectangle.png" alt="Vertical Rectangle" >
+<img src="http://bakuanimation.com/media/img/Square.png" alt="Square" width="360" >
 
-<img src="http://bakuanimation.com/media/img/Horizontal Rectangle.png" alt="Horizontal Rectangle" >
+Circle :
+
+<img src="http://bakuanimation.com/media/img/Circle.png" alt="Circle" width="360" >
+
+Vertical Rectangle :
+
+<img src="http://bakuanimation.com/media/img/Vertical Rectangle.png" alt="Vertical Rectangle" width="360" >
+
+Horizontal Rectangle :
+
+<img src="http://bakuanimation.com/media/img/Horizontal Rectangle.png" alt="Horizontal Rectangle" width="360" >
 
