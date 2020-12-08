@@ -112,3 +112,12 @@ Horizontal Rectangle :
 
 <img src="http://bakuanimation.com/media/img/Horizontal Rectangle.png" alt="Horizontal Rectangle" width="360" >
 
+### Clarity (Pixel perfection)
+
+To avoid distorting an icon, position icons “on pixel” by making the X and Y coordinates into integers, without decimals.
+
+To avoid distorting an icon, position icons “on pixel” by making the X and Y coordinates into integers, without decimals.
+
+### Rounded icons
+
+The recommended corner radius values are between 0dp and 4dp.
