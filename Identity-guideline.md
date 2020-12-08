@@ -69,3 +69,29 @@ Caption/Roboto/Regular/16px
 Designed by Julieta Ulanovsky, Sol Matas, Juan Pablo del Peral, Jacques Le Bailly
 
 https://fonts.google.com/specimen/Montserrat
+
+
+## icons
+
+### Icon sizes
+
+System icons are displayed as 18 x 18 dp. Create icons for viewing at 100% scale for pixel-perfect accuracy. On desktop, when the mouse and...
+
+System icons are displayed as 18 x 18 dp. Create icons for viewing at 100% scale for pixel-perfect accuracy.
+
+### Basic shapes
+
+Specific keylines are present for certain shapes: circle, square, rectangle, orthogonals, and diagonals. These basic shapes help unify Google system icons and regulate their placement on the icon grid.
+
+<img src="http://bakuanimation.com/media/img/grid.png" alt="grid" >
+
+<img src="http://bakuanimation.com/media/img/Keyline.png" alt="Keyline" >
+
+<img src="http://bakuanimation.com/media/img/Square.png" alt="Square" >
+
+<img src="http://bakuanimation.com/media/img/Circle.png" alt="Circle" >
+
+<img src="http://bakuanimation.com/media/img/Vertical Rectangle.png" alt="Vertical Rectangle" >
+
+<img src="http://bakuanimation.com/media/img/Horizontal Rectangle.png" alt="Horizontal Rectangle" >
+
